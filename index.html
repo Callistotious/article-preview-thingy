@@ -7,30 +7,66 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
   <title>Frontend Mentor | Article preview component</title>
+  <link rel="stylesheet" href="styles.css">
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
+  <main>
+    <section class="main">
+      <div class="imagesec"><img src="./images/drawers.jpg" alt=""></div>
+      <div class="content">
+        <div class ="text">
+          <h2>Shift the overall look and feel by adding these wonderful 
+          touches to furniture in your home</h2>
 
-  Shift the overall look and feel by adding these wonderful 
-  touches to furniture in your home
+          <p>Ever been in a room and felt like something was missing? Perhaps 
+          it felt slightly bare and uninviting. I’ve got some simple tips 
+          to help you make any room feel complete.</p>
+        </div>
+        <div id="profile" class="profile">
+          <div class="first">
+            <img src="./images/avatar-michelle.jpg" alt="mishy">
+            <div>
+              <h3>Michelle Appleton</h3>
+              <p>28 Jun 2020</p>
+            </div>
+          </div>
+          <div class="icon">
+            <img src="./images/icon-share.svg" alt="" width="20">
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="popup-hidden" class="popup-hidden">
+        <p class="popu">SHARE</p>
+        <div class="socials">
+          <img src="./images/icon-facebook.svg" alt="facebook">
+          <img src="./images/icon-twitter.svg" alt="twitter">
+          <img src="./images/icon-pinterest.svg" alt="pinterest">
+        </div>  
+    </section>
 
-  Ever been in a room and felt like something was missing? Perhaps 
-  it felt slightly bare and uninviting. I’ve got some simple tips 
-  to help you make any room feel complete.
-
-  Michelle Appleton
-  28 Jun 2020
-
-  Share
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+    <section id="pop2-hidden" class="pop2-hidden">
+      <div id="popup2-hidden" class="pop2-hidden">
+              <p class="popu">SHARE</p>
+              <div class="socials">
+                <img src="./images/icon-facebook.svg" alt="facebook">
+                <img src="./images/icon-twitter.svg" alt="twitter">
+                <img src="./images/icon-pinterest.svg" alt="pinterest">
+              </div>
+              <div class="icon">
+                  <img src="./images/icon-share.svg" alt="" width="20">
+              </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Callisto</a>.
+    </div>
+  </footer>
+  <script src="events.js"></script> 
 </body>
 </html>

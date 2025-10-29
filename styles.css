@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Young+Serif&display=swap');
+
+:root {
+ --VeryDarkGrayishBlue: hsl(217, 19%, 35%);
+ --DesaturatedDarkBlue: hsl(214, 17%, 51%);
+ --GrayishBlue: hsl(212, 23%, 69%);
+ --LightGrayishBlue: hsl(210, 46%, 95%);
+}
+
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+ font-family: "Manrope", sans-serif;
+ font-size: 13px;
+ background-color: var(--GrayishBlue);
+ color: var(--VeryDarkGrayishBlue);
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    background-color: white;
+    width: 50%;
+    display: flex;
+    border-radius: 5px;
+}
+
+.text p {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: var(--DesaturatedDarkBlue);
+}
+
+.text h2 {font-weight: 700;}
+
+
+.imagesec{
+    flex: 1;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.imagesec img{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    object-fit: cover;
+}
+
+.content {
+    flex: 2;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.pop2 {
+    position: absolute;
+    visibility: hidden;
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.first {
+    flex: 5;
+    display: flex;
+}
+
+
+.icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--LightGrayishBlue);
+    border-radius: 50%;
+    margin-right: 1.2rem;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+
+.first img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 1.2rem;
+}
+/* popup share part */
+.popup {
+   background-color: var(--VeryDarkGrayishBlue);
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   color: var(--GrayishBlue);
+   padding-left: 2rem;
+   padding-right: 2rem;
+   padding-bottom: 1rem;
+   padding-top: 1rem;
+   border-radius: 10px;
+   gap: 0.7rem;
+   position: absolute;
+   top: 50%;
+   left: 65%;
+}
+
+.popup-hidden {
+    position: absolute;
+    visibility: hidden;
+}
+/* end of that */
+
+/* second popup hide style */
+.popup2-hidden {
+    position: absolute;
+    visibility: hidden;
+}
+
+.pop2-hidden {
+    position: absolute;
+    visibility: hidden;
+}
+/* end */
+
+.popu{
+    letter-spacing: 5px;
+    font-weight: 500;
+}
+
+.socials {
+    display: flex;
+    flex-direction: row;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+
+
+@media (max-width: 1024px) {
+    .main {
+        display: flex;
+        flex-direction: column;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+}
+
+.text {
+    margin-bottom: 1.5rem;
+}
+
+    .popup2 {
+        background-color: var(--VeryDarkGrayishBlue);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        color: var(--GrayishBlue);
+        padding-left: 2rem;
+        padding-right: 2rem;
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+        border-bottom-right-radius: 5px;
+        border-bottom-left-radius: 5px;
+        gap: 0.7rem;
+        position: static;
+        flex-wrap: wrap;
+}
+
+    .popup2 .icon {
+        width: 40px;
+        height: 40px;
+        background-color: var(--LightGrayishBlue);
+        border-radius: 50%;
+        margin-left: 2.5rem;
+        align-self: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+}
+
+#popup2 .icon:hover {
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+
+    .pop2 {
+        width: 50%;
+        position: static;
+        visibility: visible;
+        margin-top: -1.5rem;
+}
+
+    .profile-hidden {
+        position: absolute;
+        visibility: hidden;
+    }
+
+    .text p{
+        margin-bottom: 0;
+    }
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
